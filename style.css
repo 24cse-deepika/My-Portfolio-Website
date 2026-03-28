@@ -1,0 +1,88 @@
+body {
+  background-color: #121212;
+  color: white;
+  font-family: 'Inter', sans-serif;
+}
+
+h1, h2{
+  font-family: 'Playfair Display', serif;
+}
+
+.head{
+    margin: 0;
+    padding: 0;
+}
+
+.sidebar, p, .nav-item {
+  font-family: 'Inter', sans-serif;
+}
+
+.card {
+  background-color: #121212;
+}
+
+.sidebar{
+    background-color: #0B0B0C;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.profile{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 50px;
+}
+
+.first-page {
+    display: flex;
+    height: 100vh;
+}
+
+.profilePhoto{
+    border-radius: 50%;
+    height: 150px;
+    width: 150px;
+}
+
+.tabs{
+    display: flex;
+    flex-direction: column;
+    gap: 30px; 
+}
+
+.contact{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    place-items: center;
+    margin-top: auto;
+    gap: 10px;
+}
+
+.btn.contact-me{
+    grid-column: 1/span 3;
+    width: 80%;
+    border-radius: 1rem;
+    padding: 10px;
+    background-color: #F59E0B;
+}
+
+.icon{
+    color: #F59E0B;
+}
+
+.tab{
+    display: flex;
+    gap: 10px;
+}
+
+.tab:hover{
+    color: #F59E0B;
+    padding: 10px;
+    border: 1px solid #F59E0B;
+    border-radius: 1rem;
+}
